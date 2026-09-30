@@ -186,10 +186,10 @@ export default function JobApplicationForm() {
                 <h3 className="text-2xl font-sans my-6">Position(s) Applying for</h3>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 font-sans mb-6">
 
-                    <label className="flex items-center">
-                        <input type="checkbox" name="position" value="Traffic Sign Technician"
-                               className="mr-2"/> Traffic Sign Technician
-                    </label>
+                    {/*<label className="flex items-center">*/}
+                    {/*    <input type="checkbox" name="position" value="Traffic Sign Technician"*/}
+                    {/*           className="mr-2"/> Traffic Sign Technician*/}
+                    {/*</label>*/}
 
                     {/*<label className="flex items-center">*/}
                     {/*    <input type="checkbox" name="position" value="Road Construction Foreman"*/}

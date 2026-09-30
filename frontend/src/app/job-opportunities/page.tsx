@@ -182,38 +182,38 @@ export default function JobOpportunities() {
             {/*    benefits="Medical, Dental and Vision Insurance, HRA, Supplemental Insurance, Holiday Pay, HWA, 401K, Vacation"*/}
             {/*/>*/}
 
-            <JobPosition
-                title="Sign Designer/Print and Production Technician"
-                icon={<FaPrint />}
-                summary="San Bar Construction Corp. is seeking a Sign Designer/Print and Production Technician to join its in-house sign shop. This hands-on production position focuses on sign design, fabrication setup, and large-format printing rather than traditional or marketing-focused graphic design."
-                qualifications={[
-                    "1–2 years of experience in a sign shop or print production role",
-                    "High school diploma or equivalent",
-                    "Experience in sign design or production, ideally within a fabrication, construction, or municipal signage environment",
-                    "Proficiency in Adobe Illustrator is required",
-                    "Experience with FlexiPrint, FlexiSign, or similar sign-making software is preferred",
-                    "Strong computer skills, including the ability to import and export files and manage digital assets",
-                    "Understanding of sign construction processes, including materials, substrates, vinyl application, and lamination; training is provided",
-                    "Excellent attention to detail and the ability to manage print queues and prioritize tasks independently",
-                    "Strong problem-solving abilities and clear written and verbal communication skills",
-                    "Reliable, with consistent attendance, a positive attitude, and a strong work ethic",
-                    "Comfortable working in a fast-paced, production-driven environment",
-                    "Ability to lift up to 50 pounds occasionally and remain on your feet for extended periods",
-                    "Following a conditional offer, employment is contingent on passing a pre-employment drug test and completion of a satisfactory background check",
-                    "San Bar Construction Corp. is an Equal Opportunity Employer and encourages diversity in the workforce"
-                ]}
-                responsibilities={[
-                    "Collaborate with the sign shop production supervisor and internal departments to design, set up, and print signs that meet project requirements",
-                    "Prepare files for printing, plotting, cutting, and laminating using large-format printers and related equipment",
-                    "Manage multiple signage projects while ensuring accurate production and timely delivery",
-                    "Perform daily, weekly, and monthly maintenance on printers, laminators, and other sign shop equipment",
-                    "Ensure materials and supplies are stocked for uninterrupted production",
-                    "Occasionally interact with customers to clarify specifications or provide sign proofs"
-                ]}
-                jobType="Full-time"
-                compensation="$23.00 per hour"
-                benefits="Medical, Dental and Vision Insurance, HRA, Supplemental Insurance, Holiday Pay, HWA, 401K, and Vacation"
-            />
+            {/*<JobPosition*/}
+            {/*    title="Sign Designer/Print and Production Technician"*/}
+            {/*    icon={<FaPrint />}*/}
+            {/*    summary="San Bar Construction Corp. is seeking a Sign Designer/Print and Production Technician to join its in-house sign shop. This hands-on production position focuses on sign design, fabrication setup, and large-format printing rather than traditional or marketing-focused graphic design."*/}
+            {/*    qualifications={[*/}
+            {/*        "1–2 years of experience in a sign shop or print production role",*/}
+            {/*        "High school diploma or equivalent",*/}
+            {/*        "Experience in sign design or production, ideally within a fabrication, construction, or municipal signage environment",*/}
+            {/*        "Proficiency in Adobe Illustrator is required",*/}
+            {/*        "Experience with FlexiPrint, FlexiSign, or similar sign-making software is preferred",*/}
+            {/*        "Strong computer skills, including the ability to import and export files and manage digital assets",*/}
+            {/*        "Understanding of sign construction processes, including materials, substrates, vinyl application, and lamination; training is provided",*/}
+            {/*        "Excellent attention to detail and the ability to manage print queues and prioritize tasks independently",*/}
+            {/*        "Strong problem-solving abilities and clear written and verbal communication skills",*/}
+            {/*        "Reliable, with consistent attendance, a positive attitude, and a strong work ethic",*/}
+            {/*        "Comfortable working in a fast-paced, production-driven environment",*/}
+            {/*        "Ability to lift up to 50 pounds occasionally and remain on your feet for extended periods",*/}
+            {/*        "Following a conditional offer, employment is contingent on passing a pre-employment drug test and completion of a satisfactory background check",*/}
+            {/*        "San Bar Construction Corp. is an Equal Opportunity Employer and encourages diversity in the workforce"*/}
+            {/*    ]}*/}
+            {/*    responsibilities={[*/}
+            {/*        "Collaborate with the sign shop production supervisor and internal departments to design, set up, and print signs that meet project requirements",*/}
+            {/*        "Prepare files for printing, plotting, cutting, and laminating using large-format printers and related equipment",*/}
+            {/*        "Manage multiple signage projects while ensuring accurate production and timely delivery",*/}
+            {/*        "Perform daily, weekly, and monthly maintenance on printers, laminators, and other sign shop equipment",*/}
+            {/*        "Ensure materials and supplies are stocked for uninterrupted production",*/}
+            {/*        "Occasionally interact with customers to clarify specifications or provide sign proofs"*/}
+            {/*    ]}*/}
+            {/*    jobType="Full-time"*/}
+            {/*    compensation="$23.00 per hour"*/}
+            {/*    benefits="Medical, Dental and Vision Insurance, HRA, Supplemental Insurance, Holiday Pay, HWA, 401K, and Vacation"*/}
+            {/*/>*/}
 
             {/*<JobPosition*/}
             {/*    title="Road Construction Foreman"*/}
@@ -248,34 +248,34 @@ export default function JobOpportunities() {
             {/*    benefits="Medical, Dental and Vision Insurance, HRA, Supplemental Insurance, Holiday Pay, HWA, 401K"*/}
             {/*/>*/}
 
-            <JobPosition
-                title="Traffic Sign Technician"
-                icon={<FaSign/>}
-                summary="San Bar Construction Corp. is hiring a full-time, entry-level Traffic Sign Technician to support the production of signs, banners, and digitally printed media for roadway construction projects. Industry experience is not required, and training will be provided for candidates eager to learn and grow with the company."
-                qualifications={[
-                    "No industry experience required; training will be provided",
-                    "Detail-oriented",
-                    "Dependable and reliable",
-                    "Ability to work in a fast-paced environment",
-                    "Ability to work independently and as part of a team",
-                    "Self-starter",
-                    "Ability to manage multiple tasks",
-                    "Ability to lift 25 to 30 lbs.",
-                    "Ability to stand for long periods",
-                    "Knowledge of and experience using a tape measure preferred",
-                    "Good communication skills",
-                    "Following a conditional offer, employment is contingent upon passing a pre-employment drug test and completing a satisfactory background check",
-                    "San Bar Construction Corp. is an Equal Opportunity Employer and encourages diversity in the workforce"
-                ]}
-                responsibilities={[
-                    "Manufacture signs, banners, and digitally printed media",
-                    "Cut metal, wood, and other materials according to work orders",
-                    "Operate saws and other equipment used in the manufacturing process"
-                ]}
-                jobType="Full-time"
-                compensation="$14.50 per hour"
-                benefits="Medical, dental, and vision insurance; HRA; supplemental insurance; holiday pay; HWA; 401(k); and vacation"
-            />
+            {/*<JobPosition*/}
+            {/*    title="Traffic Sign Technician"*/}
+            {/*    icon={<FaSign/>}*/}
+            {/*    summary="San Bar Construction Corp. is hiring a full-time, entry-level Traffic Sign Technician to support the production of signs, banners, and digitally printed media for roadway construction projects. Industry experience is not required, and training will be provided for candidates eager to learn and grow with the company."*/}
+            {/*    qualifications={[*/}
+            {/*        "No industry experience required; training will be provided",*/}
+            {/*        "Detail-oriented",*/}
+            {/*        "Dependable and reliable",*/}
+            {/*        "Ability to work in a fast-paced environment",*/}
+            {/*        "Ability to work independently and as part of a team",*/}
+            {/*        "Self-starter",*/}
+            {/*        "Ability to manage multiple tasks",*/}
+            {/*        "Ability to lift 25 to 30 lbs.",*/}
+            {/*        "Ability to stand for long periods",*/}
+            {/*        "Knowledge of and experience using a tape measure preferred",*/}
+            {/*        "Good communication skills",*/}
+            {/*        "Following a conditional offer, employment is contingent upon passing a pre-employment drug test and completing a satisfactory background check",*/}
+            {/*        "San Bar Construction Corp. is an Equal Opportunity Employer and encourages diversity in the workforce"*/}
+            {/*    ]}*/}
+            {/*    responsibilities={[*/}
+            {/*        "Manufacture signs, banners, and digitally printed media",*/}
+            {/*        "Cut metal, wood, and other materials according to work orders",*/}
+            {/*        "Operate saws and other equipment used in the manufacturing process"*/}
+            {/*    ]}*/}
+            {/*    jobType="Full-time"*/}
+            {/*    compensation="$14.50 per hour"*/}
+            {/*    benefits="Medical, dental, and vision insurance; HRA; supplemental insurance; holiday pay; HWA; 401(k); and vacation"*/}
+            {/*/>*/}
 
 
             {/*<JobPosition*/}
