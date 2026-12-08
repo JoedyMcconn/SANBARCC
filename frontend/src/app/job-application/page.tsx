@@ -192,6 +192,11 @@ export default function JobApplicationForm() {
                     {/*</label>*/}
 
                     <label className="flex items-center">
+                        <input type="checkbox" name="position" value="Welder/Fabricator"
+                               className="mr-2"/> Welder/Fabricator
+                    </label>
+
+                    <label className="flex items-center">
                         <input type="checkbox" name="position" value="Crew Foreman"
                                className="mr-2"/> Crew Foreman
                     </label>

@@ -329,6 +329,39 @@ export default function JobOpportunities() {
             {/*/>*/}
 
             <JobPosition
+                title="Welder/Fabricator"
+                icon={<FaTools />}
+                summary="A Welder/Fabricator uses machines and hand tools to make components for larger products, such as construction equipment and other machines. They read blueprints and schematics, align components, and use hand tools or machines to complete the assembly process."
+                qualifications={[
+                    "Ability to read and interpret blueprints, layout plans, technical drawings, schematics, and machine instructions",
+                    "Proven ability to work collaboratively as part of a team",
+                    "Excellent analytical and problem-solving skills",
+                    "Ability to follow written and verbal instructions accurately",
+                    "Knowledge and experience with various welding and fabrication processes, including MIG and TIG welding, plasma cutting, torch cutting, band saws, and chop saws",
+                    "Ability to establish priorities, work independently, and achieve objectives with minimal supervision",
+                    "Ability to work effectively in a fast-paced environment",
+                    "Ability to occasionally lift up to 60 pounds",
+                    "Two (2) years of technical training or equivalent work experience",
+                    "At least one (1) year of related mechanical experience working with hydraulics, conveyors, and other mechanical applications"
+                ]}
+                responsibilities={[
+                    "Develop layouts and plan the sequence of operations using knowledge of trigonometry, geometry, electrical systems, and mechanical functions",
+                    "Account for material thickness, machine and welding shrinkage, and the physical properties of metals",
+                    "Locate and mark bending and cutting lines on workpieces",
+                    "Set up and operate fabrication equipment, including rolls, shears, flame cutters, metal brakes, and drill presses",
+                    "Design and construct templates and fixtures",
+                    "Verify that workpieces meet specifications using squares, rulers, measuring tapes, micrometers, and calipers",
+                    "Fabricate and assemble various components using different types of materials",
+                    "Set up and operate machine tools commonly used in fabrication shops, including radial drill presses, welding equipment, and grinders",
+                    "Maintain a clean, organized, and safe work environment"
+                ]}
+                conditionalOffer={true}
+                jobType="Full-time"
+                compensation="Based on experience"
+                benefits="Medical, Dental and Vision Insurance, HRA, Supplemental Insurance, Vacation, Holiday Pay, HWA and 401K"
+            />
+
+            <JobPosition
                 title="Crew Foreman"
                 icon={<FaHardHat />}
                 summary="San Bar Construction Corp. is hiring a Crew Foreman to supervise and coordinate highway construction crews working on guardrail, sign installation, and striping. The foreman delegates tasks, trains crew members, and keeps work progressing safely and on schedule."
